@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff0f5">
+<title>For Sunami ♡</title>
+<style>
+:root{--pink:#f7a9c4;--rose:#e879a4;--cream:#fffaf4;--ink:#684454;--muted:#987987;--lilac:#e9ddf8;--shadow:0 18px 55px #bd78951c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 12% 8%,#ffe3ed 0,transparent 28%),radial-gradient(circle at 92% 28%,#eee4ff 0,transparent 27%),var(--cream);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}.wrap{width:min(920px,92%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:42px 0;position:relative;overflow:hidden}.hero-card{position:relative;z-index:1;max-width:680px;padding:clamp(28px,6vw,60px);border:1px solid #fff;background:#ffffffb8;backdrop-filter:blur(12px);border-radius:34px;box-shadow:var(--shadow)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;color:var(--rose);font-weight:800}.hero h1{font-family:Georgia,serif;font-size:clamp(3rem,10vw,6.3rem);line-height:.98;margin:15px 0;color:#c75f8b;font-weight:500}.hero p{font-size:1.05rem;line-height:1.7;color:var(--muted);max-width:470px;margin:18px auto 25px}.pill{border-radius:999px;padding:14px 24px;background:linear-gradient(135deg,#f7a9c4,#e98eb5);color:white;font-weight:800;box-shadow:0 9px 24px #e879a444;transition:.2s}.pill:hover{transform:translateY(-2px);filter:saturate(1.1)}.soft-btn{background:#fff;border:1px solid #f4d5e1;color:#b65f85;border-radius:999px;padding:11px 18px;font-weight:700}
+.float{position:absolute;opacity:.55;animation:drift 7s ease-in-out infinite;font-size:clamp(20px,4vw,38px)}.f1{top:12%;left:8%}.f2{top:23%;right:9%;animation-delay:-2s}.f3{bottom:12%;left:14%;animation-delay:-4s}.f4{bottom:18%;right:12%;animation-delay:-1s}@keyframes drift{50%{transform:translateY(-18px) rotate(12deg)}}
+section{padding:75px 0}.section-head{text-align:center;margin-bottom:30px}.section-head .eyebrow{margin-bottom:9px}.section-head h2{font:500 clamp(2.1rem,6vw,3.5rem) Georgia,serif;color:#bd638b;margin:0}.section-head p{color:var(--muted);line-height:1.6}
+.panel{background:#ffffffbd;border:1px solid #fff;border-radius:28px;padding:clamp(20px,4vw,34px);box-shadow:var(--shadow)}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:24px 0}.timebox{background:#fff2f7;border:1px solid #f7dce7;border-radius:18px;min-width:78px;padding:14px 10px}.timebox strong{display:block;font-size:1.8rem;color:#c65f8d}.timebox span{font-size:.7rem;letter-spacing:.12em;color:#a77e90;text-transform:uppercase}
+.cake-area{text-align:center}.cake{width:190px;height:160px;margin:18px auto 20px;position:relative;cursor:pointer}.cake-base{position:absolute;bottom:0;left:10px;width:170px;height:82px;background:linear-gradient(#f8b6cc,#ed8fb0);border-radius:18px 18px 25px 25px;box-shadow:inset 0 -9px #dc779d,0 12px 18px #d78aa344}.cake-top{position:absolute;bottom:70px;left:10px;width:170px;height:35px;background:#fff0f5;border-radius:50%;border-bottom:5px solid #f5c4d5}.icing{position:absolute;bottom:57px;left:24px;width:24px;height:28px;background:#fff0f5;border-radius:0 0 15px 15px;box-shadow:40px 4px #fff0f5,82px 0 #fff0f5,120px 4px #fff0f5}.candle{position:absolute;bottom:101px;left:91px;width:9px;height:42px;background:repeating-linear-gradient(45deg,#fff 0 5px,#e78caf 5px 10px);border-radius:4px}.flame{position:absolute;bottom:142px;left:89px;width:13px;height:19px;background:radial-gradient(ellipse at 50% 70%,#fff8a6 0 20%,#ffb24f 55%,#ff7d83 80%);border-radius:60% 40% 60% 40%;transform:rotate(8deg);filter:drop-shadow(0 0 9px #ffb65d);animation:flicker .7s infinite alternate}.flame.off{display:none}@keyframes flicker{to{transform:rotate(-8deg) scale(.88)}}.cake-note{color:var(--muted);font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.memory{background:#fff;padding:10px 10px 17px;border-radius:13px;box-shadow:0 9px 25px #a66d7d1a;transform:rotate(var(--tilt));transition:.25s}.memory:hover{transform:translateY(-6px) rotate(0)}.memory img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:linear-gradient(135deg,#ffe0eb,#e9ddf8)}.memory .placeholder{aspect-ratio:4/5;display:grid;place-items:center;text-align:center;padding:12px;background:linear-gradient(145deg,#ffe0eb,#f4eaff);border-radius:8px;color:#b36b8d;font-family:Georgia,serif;font-size:1.2rem}.memory p{text-align:center;margin:12px 2px 0;font:italic 1rem Georgia,serif;color:#96677c}
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.reason{min-height:105px;border-radius:20px;background:linear-gradient(145deg,#fff2f7,#f5efff);border:1px solid #fff;padding:18px;text-align:center;color:#b15d83;font-weight:700;display:grid;place-items:center;transition:.2s}.reason:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.envelope-wrap{text-align:center}.envelope{width:min(300px,80vw);height:190px;margin:22px auto;position:relative;background:#f6bfd2;border-radius:12px;box-shadow:var(--shadow);cursor:pointer;overflow:hidden}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#e99bb8 50%),linear-gradient(215deg,transparent 49%,#f0abc4 50%)}.flap{position:absolute;top:0;left:0;width:0;height:0;border-left:150px solid transparent;border-right:150px solid transparent;border-top:105px solid #f9d5e2;transform-origin:top;transition:.7s;z-index:3}.letter{position:absolute;z-index:2;background:#fffdf9;left:15px;right:15px;bottom:10px;height:155px;padding:18px 15px;border-radius:8px;transition:.7s;overflow:auto;text-align:left;font:1rem/1.55 Georgia,serif;color:#795566}.envelope.open .flap{transform:rotateX(180deg)}.envelope.open .letter{transform:translateY(-75px)}
+.final-card{background:linear-gradient(135deg,#fff0f6,#f1eaff);text-align:center;border-radius:30px;padding:35px 22px}.final-card h2{font:500 clamp(2.2rem,7vw,4rem) Georgia,serif;color:#c35f8c;margin:10px}.hidden-message{display:none;margin:20px auto 0;max-width:520px;line-height:1.8;color:#91647a}.hidden-message.show{display:block;animation:fade .8s}@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+footer{text-align:center;padding:35px 15px;color:#b18b9c;font-size:.85rem}.music{position:fixed;right:16px;bottom:16px;z-index:10;border-radius:999px;background:#fff;color:#b45e84;border:1px solid #f3d5e1;padding:12px 16px;box-shadow:var(--shadow);font-weight:800}.music.playing{background:#f7a9c4;color:#fff}
+.heart{position:fixed;pointer-events:none;z-index:20;animation:rise 2.5s ease-out forwards;font-size:22px}@keyframes rise{to{transform:translateY(-180px) rotate(25deg);opacity:0}}
+@media(max-width:650px){section{padding:55px 0}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.reasons{grid-template-columns:repeat(2,1fr)}.hero-card{border-radius:26px}.timebox{min-width:67px}.memory p{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">♡</span><span class="float f4">✧</span>
+  <div class="hero-card">
+    <div class="eyebrow">a little something made with love</div>
+    <h1>For Sunami</h1>
+    <p>To my favourite person, here's a tiny corner of the internet made just to celebrate you. You deserve all the lovely things. ♡</p>
+    <button class="pill" onclick="document.querySelector('#surprise').scrollIntoView({behavior:'smooth'})">Open your birthday surprise ♡</button>
+    <div style="margin-top:22px;color:#b88a9e;font-size:.85rem">scroll slowly, there's love on every page ↓</div>
+  </div>
+</header>
+
+<main>
+<section id="count">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">the special day</div><h2>Counting down to you</h2><p>Because one day isn't enough to celebrate someone like you.</p></div>
+  <div class="panel" style="text-align:center">
+   <div id="count-label">Until your birthday magic begins…</div>
+   <div class="countdown"><div class="timebox"><strong id="days">00</strong><span>days</span></div><div class="timebox"><strong id="hours">00</strong><span>hours</span></div><div class="timebox"><strong id="mins">00</strong><span>minutes</span></div><div class="timebox"><strong id="secs">00</strong><span>seconds</span></div></div>
+   <div id="birthday-line" style="color:#c45f8b;font:1.5rem Georgia,serif"></div>
+  </div>
+ </div>
+</section>
+
+<section id="cake">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">make a wish</div><h2>A cake, just for you</h2><p>Tap the candle when you're ready to make your wish. ♡</p></div>
+  <div class="panel cake-area">
+   <div class="cake" role="button" tabindex="0" aria-label="Blow out the candle" onclick="blow()" onkeydown="if(event.key==='Enter'||event.key===' '){blow()}">
+    <div class="flame" id="flame"></div><div class="candle"></div><div class="icing"></div><div class="cake-top"></div><div class="cake-base"></div>
+   </div>
+   <div id="cake-message" class="cake-note">One little wish, a whole lot of love.</div>
+   <button class="soft-btn" onclick="blow()">Blow the candle ✨</button>
+  </div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">little pieces of us</div><h2>Our favourite moments</h2><p>Some memories deserve their own little frame. Replace these with your photos before sharing.</p></div>
+  <div class="grid">
+   <div class="memory" style="--tilt:-2deg"><img src="photos/photo1.jpg" alt="Sunami, smiling"><p>my favourite view ♡</p></div>
+   <div class="memory" style="--tilt:2deg"><img src="photos/photo2.jpg" alt="Sunami"><p>that smile. always that smile.</p></div>
+   <div class="memory" style="--tilt:-1deg"><img src="photos/photo3.jpg" alt="Sunami"><p>pretty in every little way</p></div>
+   <div class="memory" style="--tilt:2deg"><img src="photos/photo4.jpg" alt="Sunami"><p>a face I could never get tired of</p></div>
+   <div class="memory" style="--tilt:-2deg"><img src="photos/photo5.png" alt="Sunami"><p>my favourite person ♡</p></div>
+   <div class="memory" style="--tilt:1deg"><img src="photos/photo6.jpg" alt="Sunami"><p>you make every frame lovely</p></div>
+   <div class="memory" style="--tilt:-1deg"><img src="photos/photo7.jpg" alt="Sunami"><p>the prettiest kind of sunshine</p></div>
+   <div class="memory" style="--tilt:2deg"><img src="photos/photo8.png" alt="Sunami"><p>one more reason to smile ♡</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="reasons">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">a small list, really</div><h2>Reasons I love you</h2><p>Tap each heart. And yes, there are a million more.</p></div>
+  <div class="reasons" id="reason-grid"></div>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">just between us</div><h2>A letter for you</h2><p>There's something I wanted you to read slowly.</p></div>
+  <div class="envelope-wrap">
+   <div class="envelope" id="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="Open love letter">
+    <div class="letter"><strong>My Sunami,</strong><br><br>Happy birthday, my favourite person. I hope today reminds you how loved, precious and special you are. Thank you for being you — for your smile, your little ways, and all the moments that become my favourite memories just because you're in them.<br><br>I wish I could pause time in every happy moment with you, but more than that, I want us to make a thousand more. May this year be gentle with you, full of reasons to smile, and bring you everything your heart has been quietly wishing for.<br><br>Keep smiling, birthday girl. I'm always cheering for you.<br><br>With all my love ♡</div>
+    <div class="flap"></div>
+   </div>
+   <button class="soft-btn" onclick="openLetter()">Open my letter 💌</button>
+  </div>
+ </div>
+</section>
+
+<section id="surprise">
+ <div class="wrap">
+  <div class="final-card">
+   <div style="font-size:2rem">🎀 ✨ 🎂 ✨ 🎀</div>
+   <div class="eyebrow">one last thing</div>
+   <h2>Happy Birthday, Sunami!</h2>
+   <p style="color:#987987;line-height:1.7">I hope your day is as lovely as the happiness you bring into mine.</p>
+   <button class="pill" onclick="reveal()">Tap for one last surprise ♡</button>
+   <div class="hidden-message" id="final-message">If I could give you one thing today, it would be the ability to see yourself through my eyes — so you'd know just how wonderful you are. Here's to your dreams, your laughter, your happiness, and all the beautiful little moments still waiting for us. I love you, Sunami. ♡<br><br><span style="font-size:1.5rem">♡ ♡ ♡</span></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>made with lots of love, just for Sunami ♡</footer>
+<audio id="birthdaySong" preload="none" loop>
+ <source src="blue-instrumental.mp3" type="audio/mpeg">
+</audio>
+<button class="music" id="musicBtn" onclick="toggleMusic()">♫ Play Blue (instrumental)</button>
+<script>
+/* Birthday target: 20 December 2026, local device time. Change the date below if needed. */
+const birthday = new Date(2026, 11, 20, 0, 0, 0);
+function tick(){
+ const now=new Date(), diff=birthday-now;
+ if(diff<=0){document.getElementById('count-label').textContent="It's your day, birthday girl!";document.getElementById('birthday-line').textContent="Happy Birthday, Sunami! ♡";['days','hours','mins','secs'].forEach(x=>document.getElementById(x).textContent='00');return}
+ const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;
+ document.getElementById('days').textContent=String(d).padStart(2,'0');document.getElementById('hours').textContent=String(h).padStart(2,'0');document.getElementById('mins').textContent=String(m).padStart(2,'0');document.getElementById('secs').textContent=String(s).padStart(2,'0');
+}
+tick();setInterval(tick,1000);
+function hearts(n=12){for(let i=0;i<n;i++){const e=document.createElement('span');e.className='heart';e.textContent=['♡','💗','✧','💕'][Math.floor(Math.random()*4)];e.style.left=(10+Math.random()*80)+'vw';e.style.bottom='8px';document.body.appendChild(e);setTimeout(()=>e.remove(),2600)}}
+function blow(){document.getElementById('flame').classList.add('off');document.getElementById('cake-message').textContent="Wish made! May all the good things find you, Sunami. ♡";hearts(20)}
+const reasons=["Your smile fixes my mood ♡","The little things you do","Your laugh, always","How you make ordinary days special","Your kind heart","Because you're simply you","The way you look at me","Every memory we make","A million reasons I can't fit here"];
+const rg=document.getElementById('reason-grid');reasons.forEach((r,i)=>{const b=document.createElement('button');b.className='reason';b.innerHTML='♡<br><span style="font-weight:600;font-size:.9rem">Tap to reveal</span>';b.onclick=()=>{b.innerHTML='♡<br><span style="font-weight:700;font-size:.95rem">'+r+'</span>';b.style.background='linear-gradient(145deg,#ffe0eb,#eee4ff)'};rg.appendChild(b)});
+function openLetter(){document.getElementById('envelope').classList.toggle('open');hearts(5)}
+function reveal(){document.getElementById('final-message').classList.toggle('show');hearts(28)}
+const birthdaySong=document.getElementById('birthdaySong');
+async function toggleMusic(){
+ const btn=document.getElementById('musicBtn');
+ if(birthdaySong.paused){
+   try{await birthdaySong.play();btn.textContent='♫ Pause Blue';btn.classList.add('playing');}
+   catch(e){btn.textContent='♫ Add the instrumental file';alert('Add your legally obtained Blue instrumental audio as blue-instrumental.mp3 in the website folder, then try again.');}
+ }else{
+   birthdaySong.pause();btn.textContent='♫ Play Blue (instrumental)';btn.classList.remove('playing');
+ }
+}
+</script>
+</body>
+</html>
